@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Hausmeister Deutsch – Demo</title>
+</head>
+<body>
+  <h1>Hausmeister Deutsch – Demo</h1>
+  <p>Questa è la demo PWA per allenare il tedesco da Hausmeister.</p>
+
+  <button onclick="reply()">Simula risposta</button>
+
+  <p id="response" style="display:none; margin-top:20px;">
+    Besser so: <strong>„Die Heizung funktioniert nicht.“</strong>
+  </p>
+
+  <script>
+    function reply() {
+      document.getElementById("response").style.display = "block";
+    }
+  </script>
+</body>
+</html>
